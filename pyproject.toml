@@ -106,6 +106,8 @@ ignore_missing_imports = true
 [tool.ruff]
 line-length = 88
 target-version = "py311"
+# Newer Ruff releases also format code blocks inside Markdown.
+extend-exclude = ["*.md"]
 
 [tool.ruff.lint]
 select = [
